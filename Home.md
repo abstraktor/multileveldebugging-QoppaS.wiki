@@ -1,13 +1,26 @@
-```ohm
+serializedGrammar
+^ 'Qoppa <: BaseGrammar {
 
-Lisp {
-  SExpression = atomic_symbol
-    | List
-    
-  List = ''('' SExpression* '')''
-    
-  atomic_symbol
-    =  letter alnum*
-}
+List = ''('' SExpression* '')''
 
-```
+SExpression
+  = atom
+  | List
+
+atom
+  = number -- number
+   | standard_char+  -- symbol
+
+number
+    = ''-''? digit+ (''.'' digit+)?
+
+standard_char
+  = letter
+   | digit
+   | '':''
+   | ''+''
+   | ''-'' 
+   | ''*''
+   | ''/''
+   | ''^''
+}'

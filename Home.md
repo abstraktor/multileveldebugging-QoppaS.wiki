@@ -1,3 +1,5 @@
+```smalltalk
+
 serializedGrammar
 ^ 'Qoppa <: BaseGrammar {
 
@@ -24,3 +26,5 @@ standard_char
    | ''/''
    | ''^''
 }'
+
+```
